@@ -1,0 +1,14 @@
+# Project: A Vocabulary Builder App
+
+##  Goals
+- Primary Goal:  Teach 5 new words daily
+- Style Goal:    Show meaning and example for each word
+
+
+##  Non-Negotiable Rules (Constraints)
+**Constraint:**  * **No difficult words** - keep it easy
+* **No slang** - use proper English only
+
+
+##  Files
+* `/words/` : All vocabulary words saved here with date in column1, day number in column2 and in column 3 5 words with meaning
